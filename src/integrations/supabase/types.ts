@@ -19,21 +19,22 @@ export type Database = {
           created_at: string
           enquiry_id: string | null
           id: string
-          messages: Json
+          messages: NonNullable<Json>
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           enquiry_id?: string | null
           id: string
-          messages?: Json
+          messages?: NonNullable<Json>
           updated_at?: string
         }
         Update: {
           created_at?: string
           enquiry_id?: string | null
           id?: string
-          messages?: Json
+          messages?: NonNullable<Json>
           updated_at?: string
         }
         Relationships: []
@@ -59,6 +60,7 @@ export type Database = {
           survey_at: string | null
           visit_preference: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email?: string | null
@@ -127,6 +129,7 @@ export type Database = {
           specialist_pence: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           actual_person_days?: number
           estimate_id: string
@@ -166,6 +169,7 @@ export type Database = {
           session_id: string
           storage_path: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -196,26 +200,27 @@ export type Database = {
         Row: {
           created_at: string
           id: string
-          pricing_snapshot: Json
-          result: Json
+          pricing_snapshot: NonNullable<Json>
+          result: NonNullable<Json>
           session_id: string
-          specification: Json
+          specification: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
-          pricing_snapshot: Json
-          result: Json
+          pricing_snapshot: NonNullable<Json>
+          result: NonNullable<Json>
           session_id: string
-          specification: Json
+          specification: NonNullable<Json>
         }
         Update: {
           created_at?: string
           id?: string
-          pricing_snapshot?: Json
-          result?: Json
+          pricing_snapshot?: NonNullable<Json>
+          result?: NonNullable<Json>
           session_id?: string
-          specification?: Json
+          specification?: NonNullable<Json>
         }
         Relationships: [
           {
@@ -231,15 +236,16 @@ export type Database = {
         Row: {
           created_at: string
           id: string
-          next_data: Json
+          next_data: NonNullable<Json>
           previous_data: Json | null
           record_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
-          next_data: Json
+          next_data: NonNullable<Json>
           previous_data?: Json | null
           record_id: string
           user_id: string
@@ -247,7 +253,7 @@ export type Database = {
         Update: {
           created_at?: string
           id?: string
-          next_data?: Json
+          next_data?: NonNullable<Json>
           previous_data?: Json | null
           record_id?: string
           user_id?: string
@@ -256,21 +262,22 @@ export type Database = {
       }
       estimating_catalog: {
         Row: {
-          data: Json
+          data: NonNullable<Json>
           id: string
           kind: string
           name: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
-          data?: Json
+          data?: NonNullable<Json>
           id: string
           kind: string
           name: string
           updated_at?: string
         }
         Update: {
-          data?: Json
+          data?: NonNullable<Json>
           id?: string
           kind?: string
           name?: string
@@ -286,6 +293,7 @@ export type Database = {
           project_state: Json | null
           token_hash: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id: string
@@ -311,6 +319,7 @@ export type Database = {
           updated_at: string
           vat_registered: boolean | null
         }
+        ComputedFields: never
         Insert: {
           id?: number
           markup_percent?: number
@@ -341,6 +350,7 @@ export type Database = {
           source: string | null
           visitor_id: string
         }
+        ComputedFields: never
         Insert: {
           city?: string | null
           country?: string | null
@@ -371,6 +381,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
